@@ -1,7 +1,7 @@
 # ConfigForge
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
-An open-source CLI tool to convert configuration files between formats.  
-
+An open-source CLI tool to convert configuration files between formats.
 
 ## Supported Formats
 
@@ -13,23 +13,23 @@ An open-source CLI tool to convert configuration files between formats.
 ## Prerequisites
 
 - **Lua 5.4**: The tool requires Lua 5.4 runtime environment.
-  - Windows: [Lua Binaries](http://luabinaries.sourceforge.net/)
-  - Linux: `sudo apt install lua5.4`
-  - macOS: `brew install lua`
-  
+ - Windows: [Lua Binaries](http://luabinaries.sourceforge.net/)
+ - Linux: `sudo apt install lua5.4`
+ - macOS: `brew install lua`
+
 ## Installation
 
 1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/muhammad-fiaz/configforge-lua.git
-    cd configforge-lua
-    ```
+ ```bash
+ git clone https://github.com/muhammad-fiaz/configforge-lua.git
+ cd configforge-lua
+ ```
 
 2.  **Verify Installation:**
-    Run the help command (or run without arguments) to verify:
-    ```bash
-    lua configforge.lua
-    ```
+ Run the help command (or run without arguments) to verify:
+ ```bash
+ lua configforge.lua
+ ```
 
 ## Usage and Examples
 
@@ -41,21 +41,21 @@ Create an `example.json` file with the following content:
 
 ```json
 {
-  "app": {
-    "name": "ConfigForge",
-    "version": "1.0.0",
-    "debug": true,
-    "port": 8080
-  },
-  "database": {
-    "host": "localhost",
-    "retries": 3
-  },
-  "features": [
-    "conversion",
-    "validation",
-    "diff"
-  ]
+ "app": {
+ "name": "ConfigForge",
+ "version": "1.0.0",
+ "debug": true,
+ "port": 8080
+ },
+ "database": {
+ "host": "localhost",
+ "retries": 3
+ },
+ "features": [
+ "conversion",
+ "validation",
+ "diff"
+ ]
 }
 ```
 
@@ -86,8 +86,8 @@ lua configforge.lua convert example.env output.json
 lua configforge.lua convert example.toml output.yaml
 ```
 
-**Note on ENV Files**: 
-When converting *to* ENV, nested structures are flattened (e.g., `app.port` become `APP_PORT`). 
+**Note on ENV Files**:
+When converting *to* ENV, nested structures are flattened (e.g., `app.port` become `APP_PORT`).
 When converting *from* ENV, this flat structure is preserved as keys (e.g., `APP_PORT` remains `APP_PORT`).
 
 ### 3. Validation
@@ -142,14 +142,18 @@ configforge-lua/
 ├── LICENSE           # MIT License
 ├── README.md         # Documentation
 └── src/
-    ├── cli.lua           # CLI Logic
-    ├── detect.lua        # Format detection
-    ├── diff.lua          # Diff logic
-    ├── errors.lua        # Error handling
-    ├── parser_*.lua      # For JSON, YAML, TOML, ENV
-    └── writer_*.lua      # For JSON, YAML, TOML, ENV
+ ├── cli.lua # CLI Logic
+ ├── detect.lua # Format detection
+ ├── diff.lua # Diff logic
+ ├── errors.lua # Error handling
+ ├── parser_*.lua # For JSON, YAML, TOML, ENV
+ └── writer_*.lua # For JSON, YAML, TOML, ENV
 ```
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Support
+
+If this project helps you, support its development through [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz).
